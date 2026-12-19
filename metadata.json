@@ -1,0 +1,6 @@
+{
+  "name": "Stowbay — 3D Warehouse Yard Operations",
+  "description": "Interactive 3D warehouse yard operations dashboard with live truck docking, forklift pallet simulation, reactive telemetry, fleet controls, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
